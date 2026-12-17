@@ -3,7 +3,11 @@
 /* Custom variables */
 :root {
     --bs-primary: #242485;
+    --bs-primary-hover: #3333d4;
+
     --bs-secondary: #AEE2FF;
+    --bs-secondary-hover: #dbf3ff;
+
     --bs-primary-rgb: 36, 36, 133;
     --bs-secondary-rgb: 174, 226, 255;
 }
@@ -46,8 +50,40 @@ body {
 */
 
 
-/* links */
+/* buttons & Links */
 .btn-primary {
+    background-color: var(--bs-primary);
+    color: var(--bs-secondary);
+    min-width: 300px;
+    min-height: 100px;
+    font-family: 'oswald';
+    font-size: 2rem;
+}
+
+.btn-secondary {
+    background-color: var(--bs-secondary);
+    color: var(--bs-primary);
+    min-width: 300px;
+    min-height: 100px;
+    font-family: 'oswald';
+    font-size: 2rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--bs-primary-hover);
+}
+
+.btn-secondary:hover {
+    background-color: var(--bs-secondary-hover);
+    color: var(--bs-primary-hover);
+}
+
+.btn-card:hover {
+    background-color: var(--bs-primary-hover);
+    color: white;
+}
+
+.btn-card {
     background-color: var(--bs-primary);
     color: var(--bs-secondary);
 }
@@ -56,8 +92,8 @@ body {
     color: var(--bs-secondary);
 }
 
-.nav-link-hover {
-    color: var(--bs-primary);
+.nav-link:hover {
+    color: white;
 }
 
 /*navbar*/
@@ -87,9 +123,35 @@ body {
     padding: 5rem;
 }
 
+/* hero 2 */
+.hero2 {
+    min-height:400px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hero2-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem;
+    color: var(--bs-primary);
+    background-color: var(--bs-secondary);
+}
+
+.hero2-copy p {
+    margin-bottom: 0;
+}
+
+.hero2-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 /*events*/
 .events {
-    height: 400px;
+    min-height: 400px;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -101,6 +163,7 @@ body {
     padding: 5rem;
     color: var(--bs-secondary);
     background-color: var(--bs-primary);
+    gap: 0.75rem;
 }
 
 .events-copy p {
@@ -136,6 +199,22 @@ body {
         height: 280px;
     }
 
+    /* hero 2*/
+    .hero2 {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .hero2-copy {
+        min-height: 240px;
+    }
+
+    .hero2-image {
+        height: 280px;
+    }
+
+
+    /* cards home*/
    .cards-home{
     padding-top: 0%;
    }
@@ -143,6 +222,7 @@ body {
 
 /*Tablet*/
 @media (max-width: 1000.98px) {
+    /* cards home */
     .cards-home {
         padding-top: 0%;
     }
