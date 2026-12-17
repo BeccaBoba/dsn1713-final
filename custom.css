@@ -8,6 +8,25 @@
     --bs-secondary-rgb: 174, 226, 255;
 }
 
+/* bootstrap colors */
+.bg-primary {
+    background-color: var(--bs-primary) !important;
+}
+
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--bs-secondary) !important;
+}
+
+.text-secondary {
+    color: var(--bs-secondary) !important;
+}
+
+
+/*text*/
 h1, h2, h3, h4, h5, h6 {
     font-family: "Oswald", sans-serif;
 }
@@ -18,7 +37,8 @@ body {
 
 /*containers*/
 .container {
-    margin: 0 auto;
+    margin: 5rem auto;
+    padding: 2rem;
     max-width: 1200px;
 }
 
@@ -34,6 +54,13 @@ body {
 
 .nav-link-hover {
     color: var(--bs-primary);
+}
+
+/*navbar*/
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
 
 /*hero*/
@@ -80,6 +107,8 @@ body {
     height: 100%;
     object-fit: cover;
 }
+
+/*cards*/
 
 @media (max-width: 767.98px) {
     .events {
