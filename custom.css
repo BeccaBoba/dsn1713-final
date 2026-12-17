@@ -1,5 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
 
+/* Custom variables */
+:root {
+    --bs-primary: #242485;
+    --bs-secondary: #AEE2FF;
+    --bs-primary-rgb: 36, 36, 133;
+    --bs-secondary-rgb: 174, 226, 255;
+}
+
 h1, h2, h3, h4, h5, h6 {
     font-family: "Oswald", sans-serif;
 }
@@ -8,14 +16,82 @@ body {
     font-family: "Cabin", sans-serif;
 }
 
-:root {
-    --bs-primary-rgb: 36, 36, 133;
-    --bs-primary: #242485;
-    --bs-secondary-rgb: 174, 226, 255;
-    --bs-secondary: #AEE2FF;
+/*containers*/
+.container {
+    margin: 0 auto;
+    max-width: 1200px;
 }
 
+/* links */
 .btn-primary {
     background-color: var(--bs-primary);
     color: var(--bs-secondary);
+}
+
+.nav-link {
+    color: var(--bs-secondary);
+}
+
+.nav-link-hover {
+    color: var(--bs-primary);
+}
+
+/*hero*/
+.hero {
+    height: 400px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    color: #242485;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding: 5rem;
+}
+
+/*events*/
+.events {
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.events-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5rem;
+    color: var(--bs-secondary);
+    background-color: var(--bs-primary);
+}
+
+.events-copy p {
+    margin-bottom: 0;
+}
+
+.events-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+    .events {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .events-copy {
+        min-height: 240px;
+    }
+
+    .events-image {
+        height: 280px;
+    }
 }
