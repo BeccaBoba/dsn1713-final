@@ -35,12 +35,16 @@ body {
     font-family: "Cabin", sans-serif;
 }
 
-/*containers*/
+/*containers
+
 .container {
     margin: 5rem auto;
     padding: 2rem;
     max-width: 1200px;
 }
+
+*/
+
 
 /* links */
 .btn-primary {
@@ -61,6 +65,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    gap: 0.75rem;
 }
 
 /*hero*/
@@ -109,7 +114,14 @@ body {
 }
 
 /*cards*/
+.cards-home {
+    padding-top: 5rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
 
+/*responsiveness*/
+/*phone*/
 @media (max-width: 767.98px) {
     .events {
         height: auto;
@@ -122,5 +134,16 @@ body {
 
     .events-image {
         height: 280px;
+    }
+
+   .cards-home{
+    padding-top: 0%;
+   }
+}
+
+/*Tablet*/
+@media (max-width: 1000.98px) {
+    .cards-home {
+        padding-top: 0%;
     }
 }
