@@ -39,17 +39,6 @@ body {
     font-family: "Cabin", sans-serif;
 }
 
-/*containers
-
-.container {
-    margin: 5rem auto;
-    padding: 2rem;
-    max-width: 1200px;
-}
-
-*/
-
-
 /* buttons & Links */
 .btn-primary {
     background-color: var(--bs-primary);
@@ -101,6 +90,7 @@ body {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    align-items: center;
     gap: 0.75rem;
 }
 
