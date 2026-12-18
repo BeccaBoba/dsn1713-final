@@ -47,6 +47,7 @@ body {
     min-height: 100px;
     font-family: 'oswald';
     font-size: 2rem;
+    transition: all 0.5s;
 }
 
 .btn-secondary {
@@ -56,25 +57,30 @@ body {
     min-height: 100px;
     font-family: 'oswald';
     font-size: 2rem;
+    transition: all 0.5s;
 }
 
 .btn-primary:hover {
     background-color: var(--bs-primary-hover);
+    min-width: 325px;
+    min-height: 125px;
 }
 
 .btn-secondary:hover {
     background-color: var(--bs-secondary-hover);
     color: var(--bs-primary-hover);
-}
-
-.btn-card:hover {
-    background-color: var(--bs-primary-hover);
-    color: white;
+    min-width: 325px;
+    min-height: 125px;
 }
 
 .btn-card {
     background-color: var(--bs-primary);
     color: var(--bs-secondary);
+}
+
+.btn-card:hover {
+    background-color: var(--bs-primary-hover);
+    color: white;
 }
 
 .nav-link {
